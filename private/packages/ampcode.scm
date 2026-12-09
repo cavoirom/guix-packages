@@ -7,7 +7,7 @@
 
 ;; Get new version: curl -s https://static.ampcode.com/cli/cli-version.txt
 (define ampcode-version
-  "0.0.1796572840-gea6091")
+  "0.0.1796803249-g6eb372")
 
 (define ampcode-platform
   "linux-arm64")
@@ -25,7 +25,7 @@
        ;; Update version and hash together; never fetch a moving latest binary.
        ;; Get new hash: guix download https://static.ampcode.com/cli/$(curl -s https://static.ampcode.com/cli/cli-version.txt)/amp-linux-arm64
        (sha256
-        (base32 "0vy7kc671hjk9v5qplprsc8spcp0a9wid2ifdl9wz94pp0j4jv0v"))))
+        (base32 "0dqq57b7qzh9vm76f189pakrwyhrjy6538bd4gpb9dg0h75aid81"))))
     (build-system copy-build-system)
     ;; This upstream binary is built for conventional Linux/FHS and is expected
     ;; to run through `guix shell --emulate-fhs`.
